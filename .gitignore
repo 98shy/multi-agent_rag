@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+chroma_db/
+.DS_Store
+
+# 원본 문서(PDF/사전청크 jsonl 등)는 용량이 크고(개별 100MB+) 재생성 가능하므로 git에 넣지 않는다.
+# ingest.py로 다시 색인하면 됨. 폴더 구조 유지를 위한 .gitkeep만 추적한다.
+data/regulation/*
+data/case/*
+data/procedure/*
+!data/regulation/.gitkeep
+!data/case/.gitkeep
+!data/procedure/.gitkeep
+
+# 평가 실행 결과(재생성 가능한 출력물)
+eval/results.json

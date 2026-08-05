@@ -1,0 +1,6 @@
+[
+  {
+    "query": "선박 충돌사고 발생 시 유사 사례와 손상통제 대응 방안을 알려줘",
+    "reference": "여기에 실제 정답(gold answer)을 한국어로 작성하세요. 도메인 지식이나 색인된 원본 문서를 기준으로 작성하면 됩니다. 이 파일은 형식 예시일 뿐이므로, eval/dataset.json으로 복사한 뒤 실제 query/reference 쌍으로 채우고 evaluate.py를 실행하세요."
+  }
+]
